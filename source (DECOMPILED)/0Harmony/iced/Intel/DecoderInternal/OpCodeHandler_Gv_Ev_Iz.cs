@@ -1,0 +1,50 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+
+namespace Iced.Intel.DecoderInternal
+{
+	// Token: 0x02000718 RID: 1816
+	internal sealed class OpCodeHandler_Gv_Ev_Iz : OpCodeHandlerModRM
+	{
+		// Token: 0x06002406 RID: 9222 RVA: 0x0007A1DE File Offset: 0x000783DE
+		public OpCodeHandler_Gv_Ev_Iz(Code code16, Code code32, Code code64)
+		{
+			this.codes = new Code3(code16, code32, code64);
+		}
+
+		// Token: 0x06002407 RID: 9223 RVA: 0x0007A1F4 File Offset: 0x000783F4
+		[NullableContext(1)]
+		public unsafe override void Decode(Decoder decoder, ref Instruction instruction)
+		{
+			UIntPtr uintPtr = (UIntPtr)decoder.state.operandSize;
+			instruction.InternalSetCodeNoCheck((Code)(*((ref this.codes.codes.FixedElementField) + (UIntPtr)((ulong)uintPtr * 2UL))));
+			instruction.Op0Register = ((int)uintPtr << 4) + (int)(decoder.state.reg + decoder.state.zs.extraRegisterBase) + Register.AX;
+			if (decoder.state.mod == 3U)
+			{
+				instruction.Op1Register = ((int)uintPtr << 4) + (int)(decoder.state.rm + decoder.state.zs.extraBaseRegisterBase) + Register.AX;
+			}
+			else
+			{
+				instruction.Op1Kind = OpKind.Memory;
+				decoder.ReadOpMem(ref instruction);
+			}
+			if ((uint)uintPtr == 1U)
+			{
+				instruction.Op2Kind = OpKind.Immediate32;
+				instruction.Immediate32 = decoder.ReadUInt32();
+				return;
+			}
+			if ((uint)uintPtr == 2U)
+			{
+				instruction.Op2Kind = OpKind.Immediate32to64;
+				instruction.Immediate32 = decoder.ReadUInt32();
+				return;
+			}
+			instruction.Op2Kind = OpKind.Immediate16;
+			instruction.InternalImmediate16 = decoder.ReadUInt16();
+		}
+
+		// Token: 0x04003732 RID: 14130
+		private readonly Code3 codes;
+	}
+}

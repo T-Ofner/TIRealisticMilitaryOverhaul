@@ -1,0 +1,19 @@
+{
+  "title": "Realistic Military Overhaul",
+  "author": "Big Yahu",
+  "description": "Energy-conserving laser and economy overhaul [WIP].",
+  "LoadOrder": 0,
+  "TemplatesToConcatArrays": [],
+  "TemplatesToReplaceArrays": [],
+  "TemplatesToReplace": [],
+  "Id": "RealisticMilitaryOverhaul",
+  "DisplayName": "Realistic Military Overhaul",
+  "Author": "Big Yahu",
+  "Version": "0.2.1",
+  "ManagerVersion": "0.32.5.0",
+  "GameVersion": "1.0.39",
+  "Requirements": [],
+  "LoadAfter": [],
+  "AssemblyName": "RealisticMilitaryOverhaul.dll",
+  "EntryMethod": "RealisticMilitaryOverhaul.Main.Load"
+}

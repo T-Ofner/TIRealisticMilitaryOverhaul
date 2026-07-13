@@ -1,0 +1,12 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896498_00230Harmony/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896490_0023Assembly_002DCSharp_002Dfirstpass/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896491_0023Assembly_002DCSharp/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da4975389649a_0023mscorlib_002E2/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896492_0023mscorlib/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896493_0023Unity_002ETextMeshPro/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896494_0023UnityEngine_002EAudioModule/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896495_0023UnityEngine_002ECoreModule/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896496_0023UnityEngine_002EPhysicsModule/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896497_0023UnityEngine_002EUI/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=77a1ad58_002D172f_002D40fd_002Da676_002Da49753896499_0023UnityModManager/@EntryIndexedValue">True</s:Boolean></wpf:ResourceDictionary>

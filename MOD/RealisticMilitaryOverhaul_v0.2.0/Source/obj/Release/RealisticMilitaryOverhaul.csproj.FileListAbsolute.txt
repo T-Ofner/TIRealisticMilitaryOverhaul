@@ -1,0 +1,5 @@
+C:\Users\ich\Desktop\Terra Invicta\MOD\RealisticMilitaryOverhaul_v0.2.0\Source\obj\Release\RealisticMilitaryOverhaul.csprojResolveAssemblyReference.cache
+C:\Users\ich\Desktop\Terra Invicta\MOD\RealisticMilitaryOverhaul_v0.2.0\Source\obj\Release\RealisticMilitaryOverhaul.dll
+C:\Users\ich\Desktop\Terra Invicta\MOD\RealisticMilitaryOverhaul_v0.2.0\Source\obj\Release\RealisticMilitaryOverhaul.pdb
+C:\Users\ich\Desktop\Terra Invicta\MOD\RealisticMilitaryOverhaul_v0.2.0\RealisticMilitaryOverhaul.dll
+C:\Users\ich\Desktop\Terra Invicta\MOD\RealisticMilitaryOverhaul_v0.2.0\RealisticMilitaryOverhaul.pdb

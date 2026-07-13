@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Settings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EnableEconomyOverhaul>true</EnableEconomyOverhaul>
+  <EnableExtendedEconomyPriorities>true</EnableExtendedEconomyPriorities>
+  <IPPowerMultiplier>1</IPPowerMultiplier>
+  <BillionsPerIP>100</BillionsPerIP>
+  <EmissionsMultiplier>0.5</EmissionsMultiplier>
+  <InfrastructureRegionMultiplier>1.5</InfrastructureRegionMultiplier>
+  <WelfareScaler>0.15</WelfareScaler>
+  <EnableLaserOverhaul>true</EnableLaserOverhaul>
+  <TargetSpotDiameter_m>1</TargetSpotDiameter_m>
+  <AiryDiameterCoefficient>2.44</AiryDiameterCoefficient>
+  <LaserJitterMultiplier>1</LaserJitterMultiplier>
+  <MaximumOperationalRange_km>0</MaximumOperationalRange_km>
+  <AbsorptivityScale>1</AbsorptivityScale>
+  <MinimumAbsorptivity>0.02</MinimumAbsorptivity>
+  <MaximumAbsorptivity>0.995</MaximumAbsorptivity>
+  <HotSurfaceAbsorptionEnhancement>0.75</HotSurfaceAbsorptionEnhancement>
+  <MaximumPlasmaShieldingLoss>0.3</MaximumPlasmaShieldingLoss>
+  <PlasmaHalfResponseFluence_MJm2>0.1</PlasmaHalfResponseFluence_MJm2>
+  <SoftXRayAbsorptivity>0.98</SoftXRayAbsorptivity>
+  <HardXRayDamageCoupling>0.98</HardXRayDamageCoupling>
+  <ArmorReferenceArea_m2>0.005</ArmorReferenceArea_m2>
+  <ArmorErosionScale>1</ArmorErosionScale>
+</Settings>

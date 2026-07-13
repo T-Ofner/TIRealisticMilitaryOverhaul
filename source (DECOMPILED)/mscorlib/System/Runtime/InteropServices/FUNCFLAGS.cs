@@ -1,0 +1,38 @@
+﻿using System;
+
+namespace System.Runtime.InteropServices
+{
+	// Token: 0x02000907 RID: 2311
+	[Flags]
+	[Obsolete("Use System.Runtime.InteropServices.ComTypes.FUNCFLAGS instead. http://go.microsoft.com/fwlink/?linkid=14202", false)]
+	[Serializable]
+	public enum FUNCFLAGS : short
+	{
+		// Token: 0x04002D6B RID: 11627
+		FUNCFLAG_FRESTRICTED = 1,
+		// Token: 0x04002D6C RID: 11628
+		FUNCFLAG_FSOURCE = 2,
+		// Token: 0x04002D6D RID: 11629
+		FUNCFLAG_FBINDABLE = 4,
+		// Token: 0x04002D6E RID: 11630
+		FUNCFLAG_FREQUESTEDIT = 8,
+		// Token: 0x04002D6F RID: 11631
+		FUNCFLAG_FDISPLAYBIND = 16,
+		// Token: 0x04002D70 RID: 11632
+		FUNCFLAG_FDEFAULTBIND = 32,
+		// Token: 0x04002D71 RID: 11633
+		FUNCFLAG_FHIDDEN = 64,
+		// Token: 0x04002D72 RID: 11634
+		FUNCFLAG_FUSESGETLASTERROR = 128,
+		// Token: 0x04002D73 RID: 11635
+		FUNCFLAG_FDEFAULTCOLLELEM = 256,
+		// Token: 0x04002D74 RID: 11636
+		FUNCFLAG_FUIDEFAULT = 512,
+		// Token: 0x04002D75 RID: 11637
+		FUNCFLAG_FNONBROWSABLE = 1024,
+		// Token: 0x04002D76 RID: 11638
+		FUNCFLAG_FREPLACEABLE = 2048,
+		// Token: 0x04002D77 RID: 11639
+		FUNCFLAG_FIMMEDIATEBIND = 4096
+	}
+}

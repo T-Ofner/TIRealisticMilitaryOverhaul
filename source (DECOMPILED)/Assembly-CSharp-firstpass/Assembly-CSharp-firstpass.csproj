@@ -1,0 +1,447 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{77A1AD58-172F-40FD-A676-A49753896490}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp-firstpass</RootNamespace>
+    <AssemblyName>Assembly-CSharp-firstpass</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CgSDK">
+      <HintPath>..\..\source (OG)\TerraInvicta_Data\Managed\CgSDK.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\source (OG)\TerraInvicta_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\source (OG)\TerraInvicta_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\source (OG)\TerraInvicta_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>..\..\source (OG)\TerraInvicta_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ModestTree\Assert.cs" />
+    <Compile Include="ModestTree\LinqExtensions.cs" />
+    <Compile Include="ModestTree\Log.cs" />
+    <Compile Include="ModestTree\MiscExtensions.cs" />
+    <Compile Include="ModestTree\TypeExtensions.cs" />
+    <Compile Include="ModestTree\Util\Action.2.cs" />
+    <Compile Include="ModestTree\Util\Action.3.cs" />
+    <Compile Include="ModestTree\Util\Action.4.cs" />
+    <Compile Include="ModestTree\Util\Action.5.cs" />
+    <Compile Include="ModestTree\Util\Action.cs" />
+    <Compile Include="ModestTree\Util\Func.2.cs" />
+    <Compile Include="ModestTree\Util\Func.3.cs" />
+    <Compile Include="ModestTree\Util\Func.4.cs" />
+    <Compile Include="ModestTree\Util\Func.5.cs" />
+    <Compile Include="ModestTree\Util\Func.cs" />
+    <Compile Include="ModestTree\Util\PreserveAttribute.cs" />
+    <Compile Include="ModestTree\Util\ReflectionUtil.cs" />
+    <Compile Include="ModestTree\Util\UnityUtil.cs" />
+    <Compile Include="ModestTree\Util\ValuePair.2.cs" />
+    <Compile Include="ModestTree\Util\ValuePair.3.cs" />
+    <Compile Include="ModestTree\Util\ValuePair.4.cs" />
+    <Compile Include="ModestTree\Util\ValuePair.cs" />
+    <Compile Include="PavonisInteractive\TerraInvicta\Plugins\iCueDllHooks.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Zenject\ActionInstaller.cs" />
+    <Compile Include="Zenject\AddToCurrentGameObjectComponentProvider.cs" />
+    <Compile Include="Zenject\AddToExistingGameObjectComponentProvider.cs" />
+    <Compile Include="Zenject\AddToExistingGameObjectComponentProviderGetter.cs" />
+    <Compile Include="Zenject\AddToGameObjectComponentProviderBase.cs" />
+    <Compile Include="Zenject\AddToNewGameObjectComponentProvider.cs" />
+    <Compile Include="Zenject\AnimatorIkHandlerManager.cs" />
+    <Compile Include="Zenject\AnimatorInstaller.cs" />
+    <Compile Include="Zenject\AnimatorMoveHandlerManager.cs" />
+    <Compile Include="Zenject\ArgConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\ArgNonLazyBinder.cs" />
+    <Compile Include="Zenject\BindFinalizerWrapper.cs" />
+    <Compile Include="Zenject\BindInfo.cs" />
+    <Compile Include="Zenject\BindingCondition.cs" />
+    <Compile Include="Zenject\BindingId.cs" />
+    <Compile Include="Zenject\BindingUtil.cs" />
+    <Compile Include="Zenject\CachedProvider.cs" />
+    <Compile Include="Zenject\ConcreteBinderGeneric.cs" />
+    <Compile Include="Zenject\ConcreteBinderNonGeneric.cs" />
+    <Compile Include="Zenject\ConcreteIdBinderGeneric.cs" />
+    <Compile Include="Zenject\ConcreteIdBinderNonGeneric.cs" />
+    <Compile Include="Zenject\ConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\Context.cs" />
+    <Compile Include="Zenject\ConventionAssemblySelectionBinder.cs" />
+    <Compile Include="Zenject\ConventionBindInfo.cs" />
+    <Compile Include="Zenject\ConventionFilterTypesBinder.cs" />
+    <Compile Include="Zenject\ConventionSelectTypesBinder.cs" />
+    <Compile Include="Zenject\CopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\DefaultGameObjectKernel.cs" />
+    <Compile Include="Zenject\DiContainer.cs" />
+    <Compile Include="Zenject\DisposableManager.cs" />
+    <Compile Include="Zenject\EmptyGameObjectProvider.cs" />
+    <Compile Include="Zenject\ExecutionOrderInstaller.cs" />
+    <Compile Include="Zenject\Factory.2.cs" />
+    <Compile Include="Zenject\Factory.3.cs" />
+    <Compile Include="Zenject\Factory.4.cs" />
+    <Compile Include="Zenject\Factory.5.cs" />
+    <Compile Include="Zenject\Factory.6.cs" />
+    <Compile Include="Zenject\Factory.cs" />
+    <Compile Include="Zenject\FactoryBindInfo.cs" />
+    <Compile Include="Zenject\FactoryFromBinder.2.cs" />
+    <Compile Include="Zenject\FactoryFromBinder.3.cs" />
+    <Compile Include="Zenject\FactoryFromBinder.4.cs" />
+    <Compile Include="Zenject\FactoryFromBinder.5.cs" />
+    <Compile Include="Zenject\FactoryFromBinder.6.cs" />
+    <Compile Include="Zenject\FactoryFromBinder.cs" />
+    <Compile Include="Zenject\FactoryFromBinderBase.cs" />
+    <Compile Include="Zenject\FactoryProvider.2.cs" />
+    <Compile Include="Zenject\FactoryProvider.3.cs" />
+    <Compile Include="Zenject\FactoryProvider.4.cs" />
+    <Compile Include="Zenject\FactoryProvider.5.cs" />
+    <Compile Include="Zenject\FactoryProvider.6.cs" />
+    <Compile Include="Zenject\FactoryProvider.cs" />
+    <Compile Include="Zenject\FactoryProviderBase.cs" />
+    <Compile Include="Zenject\FactoryProviderWrapper.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinder.2.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinder.3.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinder.4.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinder.5.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinder.6.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinder.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinderBase.cs" />
+    <Compile Include="Zenject\FactorySubContainerBinderWithParams.cs" />
+    <Compile Include="Zenject\FactoryToChoiceBinder.2.cs" />
+    <Compile Include="Zenject\FactoryToChoiceBinder.3.cs" />
+    <Compile Include="Zenject\FactoryToChoiceBinder.4.cs" />
+    <Compile Include="Zenject\FactoryToChoiceBinder.5.cs" />
+    <Compile Include="Zenject\FactoryToChoiceBinder.6.cs" />
+    <Compile Include="Zenject\FactoryToChoiceBinder.cs" />
+    <Compile Include="Zenject\FactoryToChoiceIdBinder.2.cs" />
+    <Compile Include="Zenject\FactoryToChoiceIdBinder.3.cs" />
+    <Compile Include="Zenject\FactoryToChoiceIdBinder.4.cs" />
+    <Compile Include="Zenject\FactoryToChoiceIdBinder.5.cs" />
+    <Compile Include="Zenject\FactoryToChoiceIdBinder.6.cs" />
+    <Compile Include="Zenject\FactoryToChoiceIdBinder.cs" />
+    <Compile Include="Zenject\FixedTickablesTaskUpdater.cs" />
+    <Compile Include="Zenject\FromBinder.cs" />
+    <Compile Include="Zenject\FromBinderGeneric.cs" />
+    <Compile Include="Zenject\FromBinderNonGeneric.cs" />
+    <Compile Include="Zenject\GameObjectContext.cs" />
+    <Compile Include="Zenject\GameObjectCreationParameters.cs" />
+    <Compile Include="Zenject\GameObjectFactory.cs" />
+    <Compile Include="Zenject\GetFromPrefabComponentProvider.cs" />
+    <Compile Include="Zenject\GetterProvider.cs" />
+    <Compile Include="Zenject\GuiRenderableManager.cs" />
+    <Compile Include="Zenject\GuiRenderer.cs" />
+    <Compile Include="Zenject\IAnimatorIkHandler.cs" />
+    <Compile Include="Zenject\IAnimatorMoveHandler.cs" />
+    <Compile Include="Zenject\IBindingFinalizer.cs" />
+    <Compile Include="Zenject\IdBinder.cs" />
+    <Compile Include="Zenject\IdScopeConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\IFactory.2.cs" />
+    <Compile Include="Zenject\IFactory.3.cs" />
+    <Compile Include="Zenject\IFactory.4.cs" />
+    <Compile Include="Zenject\IFactory.5.cs" />
+    <Compile Include="Zenject\IFactory.6.cs" />
+    <Compile Include="Zenject\IFactory.7.cs" />
+    <Compile Include="Zenject\IFactory.cs" />
+    <Compile Include="Zenject\IFactoryResolveProvider.2.cs" />
+    <Compile Include="Zenject\IFactoryResolveProvider.3.cs" />
+    <Compile Include="Zenject\IFactoryResolveProvider.4.cs" />
+    <Compile Include="Zenject\IFactoryResolveProvider.5.cs" />
+    <Compile Include="Zenject\IFactoryResolveProvider.6.cs" />
+    <Compile Include="Zenject\IFactoryResolveProvider.cs" />
+    <Compile Include="Zenject\IFixedTickable.cs" />
+    <Compile Include="Zenject\IGuiRenderable.cs" />
+    <Compile Include="Zenject\IInitializable.cs" />
+    <Compile Include="Zenject\IInstaller.cs" />
+    <Compile Include="Zenject\IInstantiator.cs" />
+    <Compile Include="Zenject\ILateDisposable.cs" />
+    <Compile Include="Zenject\ILateTickable.cs" />
+    <Compile Include="Zenject\ILazy.cs" />
+    <Compile Include="Zenject\IMemoryPool.2.cs" />
+    <Compile Include="Zenject\IMemoryPool.3.cs" />
+    <Compile Include="Zenject\IMemoryPool.4.cs" />
+    <Compile Include="Zenject\IMemoryPool.5.cs" />
+    <Compile Include="Zenject\IMemoryPool.6.cs" />
+    <Compile Include="Zenject\IMemoryPool.7.cs" />
+    <Compile Include="Zenject\IMemoryPool.cs" />
+    <Compile Include="Zenject\InitializableManager.cs" />
+    <Compile Include="Zenject\InjectableInfo.cs" />
+    <Compile Include="Zenject\InjectArgs.cs" />
+    <Compile Include="Zenject\InjectAttribute.cs" />
+    <Compile Include="Zenject\InjectAttributeBase.cs" />
+    <Compile Include="Zenject\InjectContext.cs" />
+    <Compile Include="Zenject\InjectLocalAttribute.cs" />
+    <Compile Include="Zenject\InjectOptionalAttribute.cs" />
+    <Compile Include="Zenject\InjectSources.cs" />
+    <Compile Include="Zenject\InjectUtil.cs" />
+    <Compile Include="Zenject\Installer.2.cs" />
+    <Compile Include="Zenject\Installer.3.cs" />
+    <Compile Include="Zenject\Installer.4.cs" />
+    <Compile Include="Zenject\Installer.5.cs" />
+    <Compile Include="Zenject\Installer.6.cs" />
+    <Compile Include="Zenject\Installer.7.cs" />
+    <Compile Include="Zenject\Installer.cs" />
+    <Compile Include="Zenject\InstallerBase.cs" />
+    <Compile Include="Zenject\InstanceMethodSignalHandler.2.cs" />
+    <Compile Include="Zenject\InstanceMethodSignalHandler.3.cs" />
+    <Compile Include="Zenject\InstanceMethodSignalHandler.4.cs" />
+    <Compile Include="Zenject\InstanceMethodSignalHandler.5.cs" />
+    <Compile Include="Zenject\InstanceMethodSignalHandler.cs" />
+    <Compile Include="Zenject\InstanceMethodSignalHandlerBase.cs" />
+    <Compile Include="Zenject\InstanceProvider.cs" />
+    <Compile Include="Zenject\InstantiateOnPrefabComponentProvider.cs" />
+    <Compile Include="Zenject\Internal\ZenUtilInternal.cs" />
+    <Compile Include="Zenject\InvalidBindResponses.cs" />
+    <Compile Include="Zenject\IPlaceholderFactory.cs" />
+    <Compile Include="Zenject\IPrefabInstantiator.cs" />
+    <Compile Include="Zenject\IPrefabProvider.cs" />
+    <Compile Include="Zenject\IProvider.cs" />
+    <Compile Include="Zenject\IProviderExtensions.cs" />
+    <Compile Include="Zenject\ISignal.2.cs" />
+    <Compile Include="Zenject\ISignal.3.cs" />
+    <Compile Include="Zenject\ISignal.4.cs" />
+    <Compile Include="Zenject\ISignal.5.cs" />
+    <Compile Include="Zenject\ISignal.cs" />
+    <Compile Include="Zenject\ISignalBase.cs" />
+    <Compile Include="Zenject\ISignalHandler.cs" />
+    <Compile Include="Zenject\ISubContainerCreator.cs" />
+    <Compile Include="Zenject\ITickable.cs" />
+    <Compile Include="Zenject\IValidatable.cs" />
+    <Compile Include="Zenject\Kernel.cs" />
+    <Compile Include="Zenject\KeyedFactory.2.cs" />
+    <Compile Include="Zenject\KeyedFactory.3.cs" />
+    <Compile Include="Zenject\KeyedFactory.4.cs" />
+    <Compile Include="Zenject\KeyedFactory.5.cs" />
+    <Compile Include="Zenject\KeyedFactory.cs" />
+    <Compile Include="Zenject\KeyedFactoryBase.cs" />
+    <Compile Include="Zenject\LateTickablesTaskUpdater.cs" />
+    <Compile Include="Zenject\Lazy.cs" />
+    <Compile Include="Zenject\LazyInstanceInjector.cs" />
+    <Compile Include="Zenject\LoadSceneRelationship.cs" />
+    <Compile Include="Zenject\MemoryPool.2.cs" />
+    <Compile Include="Zenject\MemoryPool.3.cs" />
+    <Compile Include="Zenject\MemoryPool.4.cs" />
+    <Compile Include="Zenject\MemoryPool.5.cs" />
+    <Compile Include="Zenject\MemoryPool.6.cs" />
+    <Compile Include="Zenject\MemoryPool.cs" />
+    <Compile Include="Zenject\MemoryPoolBase.cs" />
+    <Compile Include="Zenject\MemoryPoolBindInfo.cs" />
+    <Compile Include="Zenject\MemoryPoolBindingFinalizer.cs" />
+    <Compile Include="Zenject\MemoryPoolExpandBinder.cs" />
+    <Compile Include="Zenject\MemoryPoolInitialSizeBinder.cs" />
+    <Compile Include="Zenject\MemoryPoolSettings.cs" />
+    <Compile Include="Zenject\MethodProvider.cs" />
+    <Compile Include="Zenject\MethodProviderMultiple.cs" />
+    <Compile Include="Zenject\MethodProviderSimple.cs" />
+    <Compile Include="Zenject\MethodProviderUntyped.cs" />
+    <Compile Include="Zenject\MethodProviderWithContainer.2.cs" />
+    <Compile Include="Zenject\MethodProviderWithContainer.3.cs" />
+    <Compile Include="Zenject\MethodProviderWithContainer.4.cs" />
+    <Compile Include="Zenject\MethodProviderWithContainer.5.cs" />
+    <Compile Include="Zenject\MethodProviderWithContainer.6.cs" />
+    <Compile Include="Zenject\MethodProviderWithContainer.cs" />
+    <Compile Include="Zenject\MonoInstaller.2.cs" />
+    <Compile Include="Zenject\MonoInstaller.3.cs" />
+    <Compile Include="Zenject\MonoInstaller.4.cs" />
+    <Compile Include="Zenject\MonoInstaller.5.cs" />
+    <Compile Include="Zenject\MonoInstaller.6.cs" />
+    <Compile Include="Zenject\MonoInstaller.7.cs" />
+    <Compile Include="Zenject\MonoInstaller.cs" />
+    <Compile Include="Zenject\MonoInstallerBase.cs" />
+    <Compile Include="Zenject\MonoInstallerUtil.cs" />
+    <Compile Include="Zenject\MonoKernel.cs" />
+    <Compile Include="Zenject\MonoMemoryPool.2.cs" />
+    <Compile Include="Zenject\MonoMemoryPool.3.cs" />
+    <Compile Include="Zenject\MonoMemoryPool.4.cs" />
+    <Compile Include="Zenject\MonoMemoryPool.5.cs" />
+    <Compile Include="Zenject\MonoMemoryPool.6.cs" />
+    <Compile Include="Zenject\MonoMemoryPool.cs" />
+    <Compile Include="Zenject\NameTransformConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\NameTransformScopeArgConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\NameTransformScopeArgNonLazyBinder.cs" />
+    <Compile Include="Zenject\NameTransformScopeConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\NonLazyBinder.cs" />
+    <Compile Include="Zenject\NullBindingFinalizer.cs" />
+    <Compile Include="Zenject\PlaceholderFactory.cs" />
+    <Compile Include="Zenject\PlaceholderFactoryBindingFinalizer.cs" />
+    <Compile Include="Zenject\PoolCleanupChecker.cs" />
+    <Compile Include="Zenject\PoolExceededFixedSizeException.cs" />
+    <Compile Include="Zenject\PoolExpandMethods.cs" />
+    <Compile Include="Zenject\PostInjectableInfo.cs" />
+    <Compile Include="Zenject\PrefabBindingFinalizer.cs" />
+    <Compile Include="Zenject\PrefabFactory.2.cs" />
+    <Compile Include="Zenject\PrefabFactory.3.cs" />
+    <Compile Include="Zenject\PrefabFactory.4.cs" />
+    <Compile Include="Zenject\PrefabFactory.5.cs" />
+    <Compile Include="Zenject\PrefabFactory.cs" />
+    <Compile Include="Zenject\PrefabGameObjectProvider.cs" />
+    <Compile Include="Zenject\PrefabInstantiator.cs" />
+    <Compile Include="Zenject\PrefabInstantiatorCached.cs" />
+    <Compile Include="Zenject\PrefabProvider.cs" />
+    <Compile Include="Zenject\PrefabProviderResource.cs" />
+    <Compile Include="Zenject\PrefabResourceBindingFinalizer.cs" />
+    <Compile Include="Zenject\PrefabResourceSingletonProviderCreator.cs" />
+    <Compile Include="Zenject\PrefabSingletonProviderCreator.cs" />
+    <Compile Include="Zenject\ProfileBlock.cs" />
+    <Compile Include="Zenject\ProjectContext.cs" />
+    <Compile Include="Zenject\ProjectKernel.cs" />
+    <Compile Include="Zenject\ProviderBindingFinalizer.cs" />
+    <Compile Include="Zenject\ProviderUtil.cs" />
+    <Compile Include="Zenject\ResolveProvider.cs" />
+    <Compile Include="Zenject\ResourceProvider.cs" />
+    <Compile Include="Zenject\RunnableContext.cs" />
+    <Compile Include="Zenject\SceneContext.cs" />
+    <Compile Include="Zenject\SceneContextRegistry.cs" />
+    <Compile Include="Zenject\SceneContextRegistryAdderAndRemover.cs" />
+    <Compile Include="Zenject\SceneDecoratorContext.cs" />
+    <Compile Include="Zenject\SceneKernel.cs" />
+    <Compile Include="Zenject\ScopableBindingFinalizer.cs" />
+    <Compile Include="Zenject\ScopeArgConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\ScopeArgNonLazyBinder.cs" />
+    <Compile Include="Zenject\ScopeConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\ScopeNonLazyBinder.cs" />
+    <Compile Include="Zenject\ScopeTypes.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstaller.2.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstaller.3.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstaller.4.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstaller.5.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstaller.6.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstaller.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstallerBase.cs" />
+    <Compile Include="Zenject\ScriptableObjectInstallerUtil.cs" />
+    <Compile Include="Zenject\ScriptableObjectResourceProvider.cs" />
+    <Compile Include="Zenject\Signal.2.cs" />
+    <Compile Include="Zenject\Signal.3.cs" />
+    <Compile Include="Zenject\Signal.4.cs" />
+    <Compile Include="Zenject\Signal.5.cs" />
+    <Compile Include="Zenject\Signal.cs" />
+    <Compile Include="Zenject\SignalBase.cs" />
+    <Compile Include="Zenject\SignalBinder.cs" />
+    <Compile Include="Zenject\SignalBinderWithId.cs" />
+    <Compile Include="Zenject\SignalExtensions.cs" />
+    <Compile Include="Zenject\SignalFromBinder.cs" />
+    <Compile Include="Zenject\SignalHandlerBase.cs" />
+    <Compile Include="Zenject\SignalHandlerBinder.2.cs" />
+    <Compile Include="Zenject\SignalHandlerBinder.3.cs" />
+    <Compile Include="Zenject\SignalHandlerBinder.4.cs" />
+    <Compile Include="Zenject\SignalHandlerBinder.5.cs" />
+    <Compile Include="Zenject\SignalHandlerBinder.cs" />
+    <Compile Include="Zenject\SignalHandlerBinderWithId.2.cs" />
+    <Compile Include="Zenject\SignalHandlerBinderWithId.3.cs" />
+    <Compile Include="Zenject\SignalHandlerBinderWithId.4.cs" />
+    <Compile Include="Zenject\SignalHandlerBinderWithId.5.cs" />
+    <Compile Include="Zenject\SignalHandlerBinderWithId.cs" />
+    <Compile Include="Zenject\SignalManager.cs" />
+    <Compile Include="Zenject\SignalSettings.cs" />
+    <Compile Include="Zenject\SingleProviderBindingFinalizer.cs" />
+    <Compile Include="Zenject\SingletonId.cs" />
+    <Compile Include="Zenject\SingletonImplIds.cs" />
+    <Compile Include="Zenject\SingletonMarkRegistry.cs" />
+    <Compile Include="Zenject\SingletonProviderCreator.cs" />
+    <Compile Include="Zenject\SingletonTypes.cs" />
+    <Compile Include="Zenject\StandardSingletonDeclaration.cs" />
+    <Compile Include="Zenject\StandardSingletonProviderCreator.cs" />
+    <Compile Include="Zenject\StaticContext.cs" />
+    <Compile Include="Zenject\StaticMethodSignalHandler.2.cs" />
+    <Compile Include="Zenject\StaticMethodSignalHandler.3.cs" />
+    <Compile Include="Zenject\StaticMethodSignalHandler.4.cs" />
+    <Compile Include="Zenject\StaticMethodSignalHandler.5.cs" />
+    <Compile Include="Zenject\StaticMethodSignalHandler.cs" />
+    <Compile Include="Zenject\StaticMethodWithInstanceSignalHandler.2.cs" />
+    <Compile Include="Zenject\StaticMethodWithInstanceSignalHandler.3.cs" />
+    <Compile Include="Zenject\StaticMethodWithInstanceSignalHandler.4.cs" />
+    <Compile Include="Zenject\StaticMethodWithInstanceSignalHandler.5.cs" />
+    <Compile Include="Zenject\StaticMethodWithInstanceSignalHandler.cs" />
+    <Compile Include="Zenject\SubContainerBinder.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByInstaller.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByMethod.2.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByMethod.3.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByMethod.4.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByMethod.5.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByMethod.6.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByMethod.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefab.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabDynamicContext.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabInstaller.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabMethod.2.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabMethod.3.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabMethod.4.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabMethod.5.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabMethod.6.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabMethod.cs" />
+    <Compile Include="Zenject\SubContainerCreatorByNewPrefabWithParams.cs" />
+    <Compile Include="Zenject\SubContainerCreatorCached.cs" />
+    <Compile Include="Zenject\SubContainerDependencyProvider.cs" />
+    <Compile Include="Zenject\SubContainerInstallerBindingFinalizer.cs" />
+    <Compile Include="Zenject\SubContainerMethodBindingFinalizer.cs" />
+    <Compile Include="Zenject\SubContainerPrefabBindingFinalizer.cs" />
+    <Compile Include="Zenject\SubContainerPrefabResourceBindingFinalizer.cs" />
+    <Compile Include="Zenject\SubContainerSingletonProviderCreatorByInstaller.cs" />
+    <Compile Include="Zenject\SubContainerSingletonProviderCreatorByMethod.cs" />
+    <Compile Include="Zenject\SubContainerSingletonProviderCreatorByNewPrefab.cs" />
+    <Compile Include="Zenject\SubContainerSingletonProviderCreatorByNewPrefabResource.cs" />
+    <Compile Include="Zenject\TaskUpdater.cs" />
+    <Compile Include="Zenject\TickableManager.cs" />
+    <Compile Include="Zenject\TickablesTaskUpdater.cs" />
+    <Compile Include="Zenject\ToChoices.cs" />
+    <Compile Include="Zenject\TransformConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\TransformScopeArgConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\TransformScopeArgNonLazyBinder.cs" />
+    <Compile Include="Zenject\TransformScopeConditionCopyNonLazyBinder.cs" />
+    <Compile Include="Zenject\TransientProvider.cs" />
+    <Compile Include="Zenject\TypeAnalyzer.cs" />
+    <Compile Include="Zenject\TypeValuePair.cs" />
+    <Compile Include="Zenject\UntypedFactoryProvider.cs" />
+    <Compile Include="Zenject\ValidationMarker.cs" />
+    <Compile Include="Zenject\ValidationUtil.cs" />
+    <Compile Include="Zenject\ZenAutoInjecter.cs" />
+    <Compile Include="Zenject\ZenjectAllowDuringValidationAttribute.cs" />
+    <Compile Include="Zenject\ZenjectBinding.cs" />
+    <Compile Include="Zenject\ZenjectException.cs" />
+    <Compile Include="Zenject\ZenjectSceneLoader.cs" />
+    <Compile Include="Zenject\ZenjectTypeInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{77A1AD58-172F-40FD-A676-A49753896492}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.CoreModule\UnityEngine.CoreModule.csproj">
+      <Project>{77A1AD58-172F-40FD-A676-A49753896495}</Project>
+      <Name>UnityEngine.CoreModule</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

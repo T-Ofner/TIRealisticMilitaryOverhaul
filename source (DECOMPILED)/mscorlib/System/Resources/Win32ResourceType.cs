@@ -1,0 +1,49 @@
+﻿using System;
+
+namespace System.Resources
+{
+	// Token: 0x020002B4 RID: 692
+	internal enum Win32ResourceType
+	{
+		// Token: 0x0400112E RID: 4398
+		RT_CURSOR = 1,
+		// Token: 0x0400112F RID: 4399
+		RT_FONT = 8,
+		// Token: 0x04001130 RID: 4400
+		RT_BITMAP = 2,
+		// Token: 0x04001131 RID: 4401
+		RT_ICON,
+		// Token: 0x04001132 RID: 4402
+		RT_MENU,
+		// Token: 0x04001133 RID: 4403
+		RT_DIALOG,
+		// Token: 0x04001134 RID: 4404
+		RT_STRING,
+		// Token: 0x04001135 RID: 4405
+		RT_FONTDIR,
+		// Token: 0x04001136 RID: 4406
+		RT_ACCELERATOR = 9,
+		// Token: 0x04001137 RID: 4407
+		RT_RCDATA,
+		// Token: 0x04001138 RID: 4408
+		RT_MESSAGETABLE,
+		// Token: 0x04001139 RID: 4409
+		RT_GROUP_CURSOR,
+		// Token: 0x0400113A RID: 4410
+		RT_GROUP_ICON = 14,
+		// Token: 0x0400113B RID: 4411
+		RT_VERSION = 16,
+		// Token: 0x0400113C RID: 4412
+		RT_DLGINCLUDE,
+		// Token: 0x0400113D RID: 4413
+		RT_PLUGPLAY = 19,
+		// Token: 0x0400113E RID: 4414
+		RT_VXD,
+		// Token: 0x0400113F RID: 4415
+		RT_ANICURSOR,
+		// Token: 0x04001140 RID: 4416
+		RT_ANIICON,
+		// Token: 0x04001141 RID: 4417
+		RT_HTML
+	}
+}

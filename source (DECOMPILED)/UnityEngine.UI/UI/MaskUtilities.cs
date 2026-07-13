@@ -1,0 +1,196 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace UnityEngine.UI
+{
+	// Token: 0x0200002A RID: 42
+	public class MaskUtilities
+	{
+		// Token: 0x060002DF RID: 735 RVA: 0x0000F478 File Offset: 0x0000D678
+		public static void Notify2DMaskStateChanged(Component mask)
+		{
+			List<Component> list = ListPool<Component>.Get();
+			mask.GetComponentsInChildren<Component>(list);
+			for (int i = 0; i < list.Count; i++)
+			{
+				if (!(list[i] == null) && !(list[i].gameObject == mask.gameObject))
+				{
+					IClippable clippable = list[i] as IClippable;
+					if (clippable != null)
+					{
+						clippable.RecalculateClipping();
+					}
+				}
+			}
+			ListPool<Component>.Release(list);
+		}
+
+		// Token: 0x060002E0 RID: 736 RVA: 0x0000F4E8 File Offset: 0x0000D6E8
+		public static void NotifyStencilStateChanged(Component mask)
+		{
+			List<Component> list = ListPool<Component>.Get();
+			mask.GetComponentsInChildren<Component>(list);
+			for (int i = 0; i < list.Count; i++)
+			{
+				if (!(list[i] == null) && !(list[i].gameObject == mask.gameObject))
+				{
+					IMaskable maskable = list[i] as IMaskable;
+					if (maskable != null)
+					{
+						maskable.RecalculateMasking();
+					}
+				}
+			}
+			ListPool<Component>.Release(list);
+		}
+
+		// Token: 0x060002E1 RID: 737 RVA: 0x0000F558 File Offset: 0x0000D758
+		public static Transform FindRootSortOverrideCanvas(Transform start)
+		{
+			List<Canvas> list = ListPool<Canvas>.Get();
+			start.GetComponentsInParent<Canvas>(false, list);
+			Canvas canvas = null;
+			for (int i = 0; i < list.Count; i++)
+			{
+				canvas = list[i];
+				if (canvas.overrideSorting)
+				{
+					break;
+				}
+			}
+			ListPool<Canvas>.Release(list);
+			if (!(canvas != null))
+			{
+				return null;
+			}
+			return canvas.transform;
+		}
+
+		// Token: 0x060002E2 RID: 738 RVA: 0x0000F5B0 File Offset: 0x0000D7B0
+		public static int GetStencilDepth(Transform transform, Transform stopAfter)
+		{
+			int num = 0;
+			if (transform == stopAfter)
+			{
+				return num;
+			}
+			Transform transform2 = transform.parent;
+			List<Mask> list = ListPool<Mask>.Get();
+			while (transform2 != null)
+			{
+				transform2.GetComponents<Mask>(list);
+				for (int i = 0; i < list.Count; i++)
+				{
+					if (list[i] != null && list[i].MaskEnabled() && list[i].graphic.IsActive())
+					{
+						num++;
+						break;
+					}
+				}
+				if (transform2 == stopAfter)
+				{
+					break;
+				}
+				transform2 = transform2.parent;
+			}
+			ListPool<Mask>.Release(list);
+			return num;
+		}
+
+		// Token: 0x060002E3 RID: 739 RVA: 0x0000F648 File Offset: 0x0000D848
+		public static bool IsDescendantOrSelf(Transform father, Transform child)
+		{
+			if (father == null || child == null)
+			{
+				return false;
+			}
+			if (father == child)
+			{
+				return true;
+			}
+			while (child.parent != null)
+			{
+				if (child.parent == father)
+				{
+					return true;
+				}
+				child = child.parent;
+			}
+			return false;
+		}
+
+		// Token: 0x060002E4 RID: 740 RVA: 0x0000F69C File Offset: 0x0000D89C
+		public static RectMask2D GetRectMaskForClippable(IClippable clippable)
+		{
+			List<RectMask2D> list = ListPool<RectMask2D>.Get();
+			List<Canvas> list2 = ListPool<Canvas>.Get();
+			RectMask2D rectMask2D = null;
+			clippable.gameObject.GetComponentsInParent<RectMask2D>(false, list);
+			if (list.Count > 0)
+			{
+				for (int i = 0; i < list.Count; i++)
+				{
+					rectMask2D = list[i];
+					if (rectMask2D.gameObject == clippable.gameObject)
+					{
+						rectMask2D = null;
+					}
+					else
+					{
+						if (rectMask2D.isActiveAndEnabled)
+						{
+							clippable.gameObject.GetComponentsInParent<Canvas>(false, list2);
+							for (int j = list2.Count - 1; j >= 0; j--)
+							{
+								if (!MaskUtilities.IsDescendantOrSelf(list2[j].transform, rectMask2D.transform) && list2[j].overrideSorting)
+								{
+									rectMask2D = null;
+									break;
+								}
+							}
+							break;
+						}
+						rectMask2D = null;
+					}
+				}
+			}
+			ListPool<RectMask2D>.Release(list);
+			ListPool<Canvas>.Release(list2);
+			return rectMask2D;
+		}
+
+		// Token: 0x060002E5 RID: 741 RVA: 0x0000F774 File Offset: 0x0000D974
+		public static void GetRectMasksForClip(RectMask2D clipper, List<RectMask2D> masks)
+		{
+			masks.Clear();
+			List<Canvas> list = ListPool<Canvas>.Get();
+			List<RectMask2D> list2 = ListPool<RectMask2D>.Get();
+			clipper.transform.GetComponentsInParent<RectMask2D>(false, list2);
+			if (list2.Count > 0)
+			{
+				clipper.transform.GetComponentsInParent<Canvas>(false, list);
+				for (int i = list2.Count - 1; i >= 0; i--)
+				{
+					if (list2[i].IsActive())
+					{
+						bool flag = true;
+						for (int j = list.Count - 1; j >= 0; j--)
+						{
+							if (!MaskUtilities.IsDescendantOrSelf(list[j].transform, list2[i].transform) && list[j].overrideSorting)
+							{
+								flag = false;
+								break;
+							}
+						}
+						if (flag)
+						{
+							masks.Add(list2[i]);
+						}
+					}
+				}
+			}
+			ListPool<RectMask2D>.Release(list2);
+			ListPool<Canvas>.Release(list);
+		}
+	}
+}

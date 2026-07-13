@@ -1,0 +1,29 @@
+﻿using System;
+
+namespace Microsoft.Cci.Pdb
+{
+	// Token: 0x0200035B RID: 859
+	internal enum CV_ptrtype
+	{
+		// Token: 0x04000C00 RID: 3072
+		CV_PTR_BASE_SEG = 3,
+		// Token: 0x04000C01 RID: 3073
+		CV_PTR_BASE_VAL,
+		// Token: 0x04000C02 RID: 3074
+		CV_PTR_BASE_SEGVAL,
+		// Token: 0x04000C03 RID: 3075
+		CV_PTR_BASE_ADDR,
+		// Token: 0x04000C04 RID: 3076
+		CV_PTR_BASE_SEGADDR,
+		// Token: 0x04000C05 RID: 3077
+		CV_PTR_BASE_TYPE,
+		// Token: 0x04000C06 RID: 3078
+		CV_PTR_BASE_SELF,
+		// Token: 0x04000C07 RID: 3079
+		CV_PTR_NEAR32,
+		// Token: 0x04000C08 RID: 3080
+		CV_PTR_64 = 12,
+		// Token: 0x04000C09 RID: 3081
+		CV_PTR_UNUSEDPTR
+	}
+}

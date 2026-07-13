@@ -1,0 +1,38 @@
+﻿using System;
+
+namespace System.Runtime.InteropServices
+{
+	// Token: 0x02000908 RID: 2312
+	[Flags]
+	[Obsolete("Use System.Runtime.InteropServices.ComTypes.VARFLAGS instead. http://go.microsoft.com/fwlink/?linkid=14202", false)]
+	[Serializable]
+	public enum VARFLAGS : short
+	{
+		// Token: 0x04002D79 RID: 11641
+		VARFLAG_FREADONLY = 1,
+		// Token: 0x04002D7A RID: 11642
+		VARFLAG_FSOURCE = 2,
+		// Token: 0x04002D7B RID: 11643
+		VARFLAG_FBINDABLE = 4,
+		// Token: 0x04002D7C RID: 11644
+		VARFLAG_FREQUESTEDIT = 8,
+		// Token: 0x04002D7D RID: 11645
+		VARFLAG_FDISPLAYBIND = 16,
+		// Token: 0x04002D7E RID: 11646
+		VARFLAG_FDEFAULTBIND = 32,
+		// Token: 0x04002D7F RID: 11647
+		VARFLAG_FHIDDEN = 64,
+		// Token: 0x04002D80 RID: 11648
+		VARFLAG_FRESTRICTED = 128,
+		// Token: 0x04002D81 RID: 11649
+		VARFLAG_FDEFAULTCOLLELEM = 256,
+		// Token: 0x04002D82 RID: 11650
+		VARFLAG_FUIDEFAULT = 512,
+		// Token: 0x04002D83 RID: 11651
+		VARFLAG_FNONBROWSABLE = 1024,
+		// Token: 0x04002D84 RID: 11652
+		VARFLAG_FREPLACEABLE = 2048,
+		// Token: 0x04002D85 RID: 11653
+		VARFLAG_FIMMEDIATEBIND = 4096
+	}
+}

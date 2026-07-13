@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Settings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EnableEconomyOverhaul>true</EnableEconomyOverhaul>
+  <EnableExtendedEconomyPriorities>true</EnableExtendedEconomyPriorities>
+  <IPPowerMultiplier>1</IPPowerMultiplier>
+  <BillionsPerIP>100</BillionsPerIP>
+  <EmissionsMultiplier>0.5</EmissionsMultiplier>
+  <InfrastructureRegionMultiplier>1.5</InfrastructureRegionMultiplier>
+  <WelfareScaler>0.15</WelfareScaler>
+  <EnableLaserOverhaul>true</EnableLaserOverhaul>
+  <TargetSpotDiameter_m>1</TargetSpotDiameter_m>
+  <AiryDiameterCoefficient>2.44</AiryDiameterCoefficient>
+  <MaximumOperationalRange_km>0</MaximumOperationalRange_km>
+  <MaximumConcentrationGain>16</MaximumConcentrationGain>
+  <HotSurfaceAbsorption>0.7</HotSurfaceAbsorption>
+  <MaximumPlasmaShieldingLoss>0.3</MaximumPlasmaShieldingLoss>
+  <MinimumArmorMaterialMultiplier>0.5</MinimumArmorMaterialMultiplier>
+  <MaximumArmorMaterialMultiplier>1.35</MaximumArmorMaterialMultiplier>
+</Settings>

@@ -1,0 +1,21 @@
+﻿using System;
+
+namespace Microsoft.Cci.Pdb
+{
+	// Token: 0x020003FC RID: 1020
+	internal enum DEBUG_S_SUBSECTION_TYPE : uint
+	{
+		// Token: 0x04000EF3 RID: 3827
+		DEBUG_S_IGNORE = 2147483648U,
+		// Token: 0x04000EF4 RID: 3828
+		DEBUG_S_SYMBOLS = 241U,
+		// Token: 0x04000EF5 RID: 3829
+		DEBUG_S_LINES,
+		// Token: 0x04000EF6 RID: 3830
+		DEBUG_S_STRINGTABLE,
+		// Token: 0x04000EF7 RID: 3831
+		DEBUG_S_FILECHKSMS,
+		// Token: 0x04000EF8 RID: 3832
+		DEBUG_S_FRAMEDATA
+	}
+}

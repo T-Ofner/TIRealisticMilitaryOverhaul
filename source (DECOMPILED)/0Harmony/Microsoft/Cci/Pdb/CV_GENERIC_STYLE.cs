@@ -1,0 +1,23 @@
+﻿using System;
+
+namespace Microsoft.Cci.Pdb
+{
+	// Token: 0x020003BA RID: 954
+	internal enum CV_GENERIC_STYLE
+	{
+		// Token: 0x04000D95 RID: 3477
+		CV_GENERIC_VOID,
+		// Token: 0x04000D96 RID: 3478
+		CV_GENERIC_REG,
+		// Token: 0x04000D97 RID: 3479
+		CV_GENERIC_ICAN,
+		// Token: 0x04000D98 RID: 3480
+		CV_GENERIC_ICAF,
+		// Token: 0x04000D99 RID: 3481
+		CV_GENERIC_IRAN,
+		// Token: 0x04000D9A RID: 3482
+		CV_GENERIC_IRAF,
+		// Token: 0x04000D9B RID: 3483
+		CV_GENERIC_UNUSED
+	}
+}

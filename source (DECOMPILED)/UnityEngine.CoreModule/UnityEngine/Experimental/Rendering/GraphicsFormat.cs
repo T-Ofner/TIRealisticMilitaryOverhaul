@@ -1,0 +1,288 @@
+﻿using System;
+using System.ComponentModel;
+
+namespace UnityEngine.Experimental.Rendering
+{
+	// Token: 0x02000433 RID: 1075
+	public enum GraphicsFormat
+	{
+		// Token: 0x04000DC2 RID: 3522
+		None,
+		// Token: 0x04000DC3 RID: 3523
+		R8_SRGB,
+		// Token: 0x04000DC4 RID: 3524
+		R8G8_SRGB,
+		// Token: 0x04000DC5 RID: 3525
+		R8G8B8_SRGB,
+		// Token: 0x04000DC6 RID: 3526
+		R8G8B8A8_SRGB,
+		// Token: 0x04000DC7 RID: 3527
+		R8_UNorm,
+		// Token: 0x04000DC8 RID: 3528
+		R8G8_UNorm,
+		// Token: 0x04000DC9 RID: 3529
+		R8G8B8_UNorm,
+		// Token: 0x04000DCA RID: 3530
+		R8G8B8A8_UNorm,
+		// Token: 0x04000DCB RID: 3531
+		R8_SNorm,
+		// Token: 0x04000DCC RID: 3532
+		R8G8_SNorm,
+		// Token: 0x04000DCD RID: 3533
+		R8G8B8_SNorm,
+		// Token: 0x04000DCE RID: 3534
+		R8G8B8A8_SNorm,
+		// Token: 0x04000DCF RID: 3535
+		R8_UInt,
+		// Token: 0x04000DD0 RID: 3536
+		R8G8_UInt,
+		// Token: 0x04000DD1 RID: 3537
+		R8G8B8_UInt,
+		// Token: 0x04000DD2 RID: 3538
+		R8G8B8A8_UInt,
+		// Token: 0x04000DD3 RID: 3539
+		R8_SInt,
+		// Token: 0x04000DD4 RID: 3540
+		R8G8_SInt,
+		// Token: 0x04000DD5 RID: 3541
+		R8G8B8_SInt,
+		// Token: 0x04000DD6 RID: 3542
+		R8G8B8A8_SInt,
+		// Token: 0x04000DD7 RID: 3543
+		R16_UNorm,
+		// Token: 0x04000DD8 RID: 3544
+		R16G16_UNorm,
+		// Token: 0x04000DD9 RID: 3545
+		R16G16B16_UNorm,
+		// Token: 0x04000DDA RID: 3546
+		R16G16B16A16_UNorm,
+		// Token: 0x04000DDB RID: 3547
+		R16_SNorm,
+		// Token: 0x04000DDC RID: 3548
+		R16G16_SNorm,
+		// Token: 0x04000DDD RID: 3549
+		R16G16B16_SNorm,
+		// Token: 0x04000DDE RID: 3550
+		R16G16B16A16_SNorm,
+		// Token: 0x04000DDF RID: 3551
+		R16_UInt,
+		// Token: 0x04000DE0 RID: 3552
+		R16G16_UInt,
+		// Token: 0x04000DE1 RID: 3553
+		R16G16B16_UInt,
+		// Token: 0x04000DE2 RID: 3554
+		R16G16B16A16_UInt,
+		// Token: 0x04000DE3 RID: 3555
+		R16_SInt,
+		// Token: 0x04000DE4 RID: 3556
+		R16G16_SInt,
+		// Token: 0x04000DE5 RID: 3557
+		R16G16B16_SInt,
+		// Token: 0x04000DE6 RID: 3558
+		R16G16B16A16_SInt,
+		// Token: 0x04000DE7 RID: 3559
+		R32_UInt,
+		// Token: 0x04000DE8 RID: 3560
+		R32G32_UInt,
+		// Token: 0x04000DE9 RID: 3561
+		R32G32B32_UInt,
+		// Token: 0x04000DEA RID: 3562
+		R32G32B32A32_UInt,
+		// Token: 0x04000DEB RID: 3563
+		R32_SInt,
+		// Token: 0x04000DEC RID: 3564
+		R32G32_SInt,
+		// Token: 0x04000DED RID: 3565
+		R32G32B32_SInt,
+		// Token: 0x04000DEE RID: 3566
+		R32G32B32A32_SInt,
+		// Token: 0x04000DEF RID: 3567
+		R16_SFloat,
+		// Token: 0x04000DF0 RID: 3568
+		R16G16_SFloat,
+		// Token: 0x04000DF1 RID: 3569
+		R16G16B16_SFloat,
+		// Token: 0x04000DF2 RID: 3570
+		R16G16B16A16_SFloat,
+		// Token: 0x04000DF3 RID: 3571
+		R32_SFloat,
+		// Token: 0x04000DF4 RID: 3572
+		R32G32_SFloat,
+		// Token: 0x04000DF5 RID: 3573
+		R32G32B32_SFloat,
+		// Token: 0x04000DF6 RID: 3574
+		R32G32B32A32_SFloat,
+		// Token: 0x04000DF7 RID: 3575
+		B8G8R8_SRGB = 56,
+		// Token: 0x04000DF8 RID: 3576
+		B8G8R8A8_SRGB,
+		// Token: 0x04000DF9 RID: 3577
+		B8G8R8_UNorm,
+		// Token: 0x04000DFA RID: 3578
+		B8G8R8A8_UNorm,
+		// Token: 0x04000DFB RID: 3579
+		B8G8R8_SNorm,
+		// Token: 0x04000DFC RID: 3580
+		B8G8R8A8_SNorm,
+		// Token: 0x04000DFD RID: 3581
+		B8G8R8_UInt,
+		// Token: 0x04000DFE RID: 3582
+		B8G8R8A8_UInt,
+		// Token: 0x04000DFF RID: 3583
+		B8G8R8_SInt,
+		// Token: 0x04000E00 RID: 3584
+		B8G8R8A8_SInt,
+		// Token: 0x04000E01 RID: 3585
+		R4G4B4A4_UNormPack16,
+		// Token: 0x04000E02 RID: 3586
+		B4G4R4A4_UNormPack16,
+		// Token: 0x04000E03 RID: 3587
+		R5G6B5_UNormPack16,
+		// Token: 0x04000E04 RID: 3588
+		B5G6R5_UNormPack16,
+		// Token: 0x04000E05 RID: 3589
+		R5G5B5A1_UNormPack16,
+		// Token: 0x04000E06 RID: 3590
+		B5G5R5A1_UNormPack16,
+		// Token: 0x04000E07 RID: 3591
+		A1R5G5B5_UNormPack16,
+		// Token: 0x04000E08 RID: 3592
+		E5B9G9R9_UFloatPack32,
+		// Token: 0x04000E09 RID: 3593
+		B10G11R11_UFloatPack32,
+		// Token: 0x04000E0A RID: 3594
+		A2B10G10R10_UNormPack32,
+		// Token: 0x04000E0B RID: 3595
+		A2B10G10R10_UIntPack32,
+		// Token: 0x04000E0C RID: 3596
+		A2B10G10R10_SIntPack32,
+		// Token: 0x04000E0D RID: 3597
+		A2R10G10B10_UNormPack32,
+		// Token: 0x04000E0E RID: 3598
+		A2R10G10B10_UIntPack32,
+		// Token: 0x04000E0F RID: 3599
+		A2R10G10B10_SIntPack32,
+		// Token: 0x04000E10 RID: 3600
+		A2R10G10B10_XRSRGBPack32,
+		// Token: 0x04000E11 RID: 3601
+		A2R10G10B10_XRUNormPack32,
+		// Token: 0x04000E12 RID: 3602
+		R10G10B10_XRSRGBPack32,
+		// Token: 0x04000E13 RID: 3603
+		R10G10B10_XRUNormPack32,
+		// Token: 0x04000E14 RID: 3604
+		A10R10G10B10_XRSRGBPack32,
+		// Token: 0x04000E15 RID: 3605
+		A10R10G10B10_XRUNormPack32,
+		// Token: 0x04000E16 RID: 3606
+		[Obsolete("Enum member GraphicsFormat.RGB_DXT1_SRGB has been deprecated. Use GraphicsFormat.RGBA_DXT1_SRGB instead (UnityUpgradable) -> RGBA_DXT1_SRGB", true)]
+		[EditorBrowsable(EditorBrowsableState.Never)]
+		RGB_DXT1_SRGB = 96,
+		// Token: 0x04000E17 RID: 3607
+		RGBA_DXT1_SRGB = 96,
+		// Token: 0x04000E18 RID: 3608
+		[Obsolete("Enum member GraphicsFormat.RGB_DXT1_UNorm has been deprecated. Use GraphicsFormat.RGBA_DXT1_UNorm instead (UnityUpgradable) -> RGBA_DXT1_UNorm", true)]
+		[EditorBrowsable(EditorBrowsableState.Never)]
+		RGB_DXT1_UNorm,
+		// Token: 0x04000E19 RID: 3609
+		RGBA_DXT1_UNorm = 97,
+		// Token: 0x04000E1A RID: 3610
+		RGBA_DXT3_SRGB,
+		// Token: 0x04000E1B RID: 3611
+		RGBA_DXT3_UNorm,
+		// Token: 0x04000E1C RID: 3612
+		RGBA_DXT5_SRGB,
+		// Token: 0x04000E1D RID: 3613
+		RGBA_DXT5_UNorm,
+		// Token: 0x04000E1E RID: 3614
+		R_BC4_UNorm,
+		// Token: 0x04000E1F RID: 3615
+		R_BC4_SNorm,
+		// Token: 0x04000E20 RID: 3616
+		RG_BC5_UNorm,
+		// Token: 0x04000E21 RID: 3617
+		RG_BC5_SNorm,
+		// Token: 0x04000E22 RID: 3618
+		RGB_BC6H_UFloat,
+		// Token: 0x04000E23 RID: 3619
+		RGB_BC6H_SFloat,
+		// Token: 0x04000E24 RID: 3620
+		RGBA_BC7_SRGB,
+		// Token: 0x04000E25 RID: 3621
+		RGBA_BC7_UNorm,
+		// Token: 0x04000E26 RID: 3622
+		RGB_PVRTC_2Bpp_SRGB,
+		// Token: 0x04000E27 RID: 3623
+		RGB_PVRTC_2Bpp_UNorm,
+		// Token: 0x04000E28 RID: 3624
+		RGB_PVRTC_4Bpp_SRGB,
+		// Token: 0x04000E29 RID: 3625
+		RGB_PVRTC_4Bpp_UNorm,
+		// Token: 0x04000E2A RID: 3626
+		RGBA_PVRTC_2Bpp_SRGB,
+		// Token: 0x04000E2B RID: 3627
+		RGBA_PVRTC_2Bpp_UNorm,
+		// Token: 0x04000E2C RID: 3628
+		RGBA_PVRTC_4Bpp_SRGB,
+		// Token: 0x04000E2D RID: 3629
+		RGBA_PVRTC_4Bpp_UNorm,
+		// Token: 0x04000E2E RID: 3630
+		RGB_ETC_UNorm,
+		// Token: 0x04000E2F RID: 3631
+		RGB_ETC2_SRGB,
+		// Token: 0x04000E30 RID: 3632
+		RGB_ETC2_UNorm,
+		// Token: 0x04000E31 RID: 3633
+		RGB_A1_ETC2_SRGB,
+		// Token: 0x04000E32 RID: 3634
+		RGB_A1_ETC2_UNorm,
+		// Token: 0x04000E33 RID: 3635
+		RGBA_ETC2_SRGB,
+		// Token: 0x04000E34 RID: 3636
+		RGBA_ETC2_UNorm,
+		// Token: 0x04000E35 RID: 3637
+		R_EAC_UNorm,
+		// Token: 0x04000E36 RID: 3638
+		R_EAC_SNorm,
+		// Token: 0x04000E37 RID: 3639
+		RG_EAC_UNorm,
+		// Token: 0x04000E38 RID: 3640
+		RG_EAC_SNorm,
+		// Token: 0x04000E39 RID: 3641
+		RGBA_ASTC4X4_SRGB,
+		// Token: 0x04000E3A RID: 3642
+		RGBA_ASTC4X4_UNorm,
+		// Token: 0x04000E3B RID: 3643
+		RGBA_ASTC5X5_SRGB,
+		// Token: 0x04000E3C RID: 3644
+		RGBA_ASTC5X5_UNorm,
+		// Token: 0x04000E3D RID: 3645
+		RGBA_ASTC6X6_SRGB,
+		// Token: 0x04000E3E RID: 3646
+		RGBA_ASTC6X6_UNorm,
+		// Token: 0x04000E3F RID: 3647
+		RGBA_ASTC8X8_SRGB,
+		// Token: 0x04000E40 RID: 3648
+		RGBA_ASTC8X8_UNorm,
+		// Token: 0x04000E41 RID: 3649
+		RGBA_ASTC10X10_SRGB,
+		// Token: 0x04000E42 RID: 3650
+		RGBA_ASTC10X10_UNorm,
+		// Token: 0x04000E43 RID: 3651
+		RGBA_ASTC12X12_SRGB,
+		// Token: 0x04000E44 RID: 3652
+		RGBA_ASTC12X12_UNorm,
+		// Token: 0x04000E45 RID: 3653
+		RGBA_ASTC4X4_UFloat = 145,
+		// Token: 0x04000E46 RID: 3654
+		RGBA_ASTC5X5_UFloat,
+		// Token: 0x04000E47 RID: 3655
+		RGBA_ASTC6X6_UFloat,
+		// Token: 0x04000E48 RID: 3656
+		RGBA_ASTC8X8_UFloat,
+		// Token: 0x04000E49 RID: 3657
+		RGBA_ASTC10X10_UFloat,
+		// Token: 0x04000E4A RID: 3658
+		RGBA_ASTC12X12_UFloat
+	}
+}
